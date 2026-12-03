@@ -1,0 +1,94 @@
+{
+  "root": "C:\\Users\\User\\.gemini\\antigravity\\scratch\\tuderdev-asset-guard\\demo_game_repo",
+  "total_files": 13,
+  "total_bytes": 6363734,
+  "elapsed_seconds": 0.0065,
+  "problematic_files": 8,
+  "errors": 8,
+  "warnings": 1,
+  "duplicate_wasted_bytes": 33697,
+  "issues": [
+    {
+      "path": "assets/audio/Boss Battle Theme Final.wav",
+      "type": "Неверное имя",
+      "severity": "ERROR",
+      "message": "содержит пробелы; мусорные слова: final; не соответствует snake_case (ожидаются строчные латинские буквы, цифры и '_')",
+      "suggestion": "Переименуйте в: boss_battle_theme.wav",
+      "details": {}
+    },
+    {
+      "path": "assets/old_backup/wood_copy.png",
+      "type": "Дубликат",
+      "severity": "ERROR",
+      "message": "Точный дубликат файла 'assets/textures/t_wood_floor_d.png' (32.9 КБ, SHA-256)",
+      "suggestion": "Удалите дубликат и используйте ссылку на 'assets/textures/t_wood_floor_d.png'",
+      "details": {
+        "original": "assets/textures/t_wood_floor_d.png",
+        "wasted_bytes": 33697
+      }
+    },
+    {
+      "path": "assets/old_backup/wood_copy.png",
+      "type": "Неверное имя",
+      "severity": "ERROR",
+      "message": "мусорные слова: copy",
+      "suggestion": "Переименуйте в: wood.png",
+      "details": {}
+    },
+    {
+      "path": "assets/textures/character_concept.psd",
+      "type": "Запрещённый файл",
+      "severity": "ERROR",
+      "message": "Исходный или временный файл 'character_concept.psd' не должен храниться в репозитории",
+      "suggestion": "Удалите файл или добавьте его расширение в .gitignore",
+      "details": {}
+    },
+    {
+      "path": "assets/textures/env_sky_4k.png",
+      "type": "Слишком большой вес",
+      "severity": "ERROR",
+      "message": "Разрешение текстуры 4096x4096 (PNG) превышает лимит 2048x2048 px (~63.8 МБ в VRAM)",
+      "suggestion": "Уменьшите текстуру до 2048px или ниже",
+      "details": {
+        "width": 4096,
+        "height": 4096,
+        "vram_mb": 63.84
+      }
+    },
+    {
+      "path": "assets/textures/ground_npot.png",
+      "type": "Слишком большой вес",
+      "severity": "WARNING",
+      "message": "Размер текстуры 1500x1500 не является степенью двойки (NPOT)",
+      "suggestion": "Приведите стороны к 256/512/1024/2048 для корректных mipmap и GPU-сжатия",
+      "details": {}
+    },
+    {
+      "path": "assets/textures/raw_noise_heavy.png",
+      "type": "Слишком большой вес",
+      "severity": "ERROR",
+      "message": "Вес файла 5.37 МБ превышает лимит для 'texture' (5.0 МБ)",
+      "suggestion": "Сожмите ассет (WebP/BC7/OGG/Draco) или уменьшите битрейт/разрешение",
+      "details": {
+        "size_mb": 5.37,
+        "limit_mb": 5.0
+      }
+    },
+    {
+      "path": "assets/textures/texture_final_v2_new.png",
+      "type": "Неверное имя",
+      "severity": "ERROR",
+      "message": "мусорные слова: final, new; содержит суффикс ручного версионирования/копии",
+      "suggestion": "Переименуйте в: texture.png",
+      "details": {}
+    },
+    {
+      "path": "assets/textures/Герой Финальный (1).png",
+      "type": "Неверное имя",
+      "severity": "ERROR",
+      "message": "содержит кириллицу; содержит пробелы; мусорные слова: финальный; содержит суффикс ручного версионирования/копии; не соответствует snake_case (ожидаются строчные латинские буквы, цифры и '_')",
+      "suggestion": "Переименуйте в: geroy.png",
+      "details": {}
+    }
+  ]
+}

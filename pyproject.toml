@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tuderdev-asset-guard"
+version = "0.1.0"
+description = "Лёгкая локальная CLI-утилита для проверки репозитория инди-игры: имена, дубликаты и тяжёлые ассеты/текстуры"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+images = ["pillow>=10.0.0"]
+
+[project.scripts]
+asset-guard = "asset_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["asset_guard*"]
